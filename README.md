@@ -58,3 +58,4 @@ CloudTrail, S3, KMS 등 보안 로그 파이프라인의 **상태(state)를 코�
 
 Terraform을 통해 인프라는 일회성 설정이 아닌,
 **행동 문법 실험을 위한 설계 요소의 일부로 관리**된다.
+# Digest-UEBA
