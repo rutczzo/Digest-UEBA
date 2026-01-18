@@ -80,4 +80,9 @@ Terraform을 통해 인프라는 일회성 설정이 아닌,
   - 위 리소스들의 생성 및 설정 상태를 코드로 정의
   - 동일 환경에서 반복 가능한 행동 문법 실험을 보장
 
-# Digest-UEBA
+### Session Definition (v1)
+
+CloudTrail Records are grouped into sessions by `userIdentity.arn`.
+Events are split into a new session when the time gap between consecutive events exceeds 10 minutes.
+Within each session, `eventName` is used as the behavior token, while `sourceIPAddress` and target resource info are stored as auxiliary features.
+
